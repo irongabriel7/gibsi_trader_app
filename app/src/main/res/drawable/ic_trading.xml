@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="@android:color/white">
+    
+    <!-- Trading Chart Icon with Candlesticks -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M3,18h2v-2L3,16v2zM7,18h2v-2L7,16v2zM11,18h2v-2h-2v2zM15,18h2v-2h-2v2zM19,18h2v-2h-2v2z"/>
+    
+    <!-- Candlestick 1 -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M4,14h1v-4L4,10v4z"/>
+    
+    <!-- Candlestick 2 -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M8,12h1v-2L8,10v2z"/>
+    
+    <!-- Candlestick 3 -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,16h1v-6L12,10v6z"/>
+    
+    <!-- Candlestick 4 -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M16,13h1v-3L16,10v3z"/>
+    
+    <!-- Candlestick 5 -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M20,15h1v-5L20,10v5z"/>
+    
+    <!-- Base line -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M3,20h18v1L3,21v-1z"/>
+    
+</vector>

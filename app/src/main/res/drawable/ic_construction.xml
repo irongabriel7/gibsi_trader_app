@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Yellow triangle construction sign -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M12 2L22 20H2L12 2z"/>
+
+    <!-- Black simplified construction worker (abstract) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M12 9L14 15L13 15.5L11 13L10 14L9 13L12 9z"/>
+</vector>

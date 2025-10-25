@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">GIBSI Trader</string>
+    
+    <!-- Work in Progress Strings -->
+    <string name="work_in_progress_title">Work in Progress</string>
+    <string name="work_in_progress_subtitle">We\'re building something amazing for you!</string>
+    <string name="work_in_progress_status">Estimated completion: Soon™</string>
+    <string name="work_in_progress_back_button">Go Back</string>
+</resources>
